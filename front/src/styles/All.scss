@@ -1,0 +1,22 @@
+.All{
+    &_item{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #222222;
+        padding: 12px;
+        border-radius: 36px;
+        border: 1px solid #FFF;
+        &_el{
+            width: 100%;
+            text-align: center;
+        }
+    }
+
+    &_item_preview{
+        width: 100%;
+        max-width: 350px;
+        border-radius: 10px;
+    }
+}

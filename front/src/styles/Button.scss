@@ -1,0 +1,15 @@
+.Button{
+    padding: 12px;
+    border-radius: 12px;
+    color: #000;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid #000;
+    transition: color 300ms, background-color 300ms, border 300ms;
+    &:hover{
+        background-color: #000;
+        color: #FFF;
+        border: 1px solid #FFF;
+    }
+}
